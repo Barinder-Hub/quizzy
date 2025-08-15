@@ -1,0 +1,23 @@
+{
+  "DVTSourceControlWorkspaceBlueprintPrimaryRemoteRepositoryKey" : "C201EB2388C7F04F4E7F1291C818887CC22E491A",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyRepositoryLocationsKey" : {
+
+  },
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyStatesKey" : {
+    "C201EB2388C7F04F4E7F1291C818887CC22E491A" : 0
+  },
+  "DVTSourceControlWorkspaceBlueprintIdentifierKey" : "2691793A-2775-4664-B1AE-7B8A20EC6793",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyPathsKey" : {
+    "C201EB2388C7F04F4E7F1291C818887CC22E491A" : "queezy\/"
+  },
+  "DVTSourceControlWorkspaceBlueprintNameKey" : "Runner",
+  "DVTSourceControlWorkspaceBlueprintVersion" : 204,
+  "DVTSourceControlWorkspaceBlueprintRelativePathToProjectKey" : "macos\/Runner.xcworkspace",
+  "DVTSourceControlWorkspaceBlueprintRemoteRepositoriesKey" : [
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/github.com\/BarinderSingh04\/queezy",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "C201EB2388C7F04F4E7F1291C818887CC22E491A"
+    }
+  ]
+}

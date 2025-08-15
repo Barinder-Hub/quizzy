@@ -1,0 +1,15 @@
+{
+  "" : {
+    "dependencies" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Pods.build/Debug/flutter_secure_storage_macos.build/Objects-normal/arm64/flutter_secure_storage_macos-master.d",
+    "diagnostics" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Pods.build/Debug/flutter_secure_storage_macos.build/Objects-normal/arm64/flutter_secure_storage_macos-master.dia",
+    "emit-module-dependencies" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Pods.build/Debug/flutter_secure_storage_macos.build/Objects-normal/arm64/flutter_secure_storage_macos-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Pods.build/Debug/flutter_secure_storage_macos.build/Objects-normal/arm64/flutter_secure_storage_macos-master-emit-module.dia",
+    "swift-dependencies" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Pods.build/Debug/flutter_secure_storage_macos.build/Objects-normal/arm64/flutter_secure_storage_macos-master.swiftdeps"
+  },
+  "/Users/barindersingh/.pub-cache/hosted/pub.dev/flutter_secure_storage_macos-3.1.3/macos/Classes/FlutterSecureStorage.swift" : {
+
+  },
+  "/Users/barindersingh/.pub-cache/hosted/pub.dev/flutter_secure_storage_macos-3.1.3/macos/Classes/FlutterSecureStoragePlugin.swift" : {
+
+  }
+}

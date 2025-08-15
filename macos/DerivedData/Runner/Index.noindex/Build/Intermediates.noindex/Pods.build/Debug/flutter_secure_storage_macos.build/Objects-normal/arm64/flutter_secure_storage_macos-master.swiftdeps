@@ -1,0 +1,7 @@
+version: "Apple Swift version 6.1 (swiftlang-6.1.0.110.21 clang-1700.0.13.3)"
+options: "171cb4924f615b5df99cbe372c435a98593df093de8b86f32265435cf7a181e9"
+build_start_time: [1747730157, 251741000]
+build_end_time: [1747730161, 244000000]
+inputs:
+  "/Users/barindersingh/.pub-cache/hosted/pub.dev/flutter_secure_storage_macos-3.1.3/macos/Classes/FlutterSecureStorage.swift": [1743576954, 62995196]
+  "/Users/barindersingh/.pub-cache/hosted/pub.dev/flutter_secure_storage_macos-3.1.3/macos/Classes/FlutterSecureStoragePlugin.swift": [1743576954, 53972981]

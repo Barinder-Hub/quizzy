@@ -1,0 +1,21 @@
+{
+  "" : {
+    "dependencies" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/Objects-normal/arm64/Runner-master.d",
+    "diagnostics" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/Objects-normal/arm64/Runner-master.dia",
+    "emit-module-dependencies" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/Objects-normal/arm64/Runner-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/Objects-normal/arm64/Runner-master-emit-module.dia",
+    "swift-dependencies" : "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/Objects-normal/arm64/Runner-master.swiftdeps"
+  },
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+
+  },
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/Flutter/GeneratedPluginRegistrant.swift" : {
+
+  },
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/Runner/AppDelegate.swift" : {
+
+  },
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/Runner/MainFlutterWindow.swift" : {
+
+  }
+}

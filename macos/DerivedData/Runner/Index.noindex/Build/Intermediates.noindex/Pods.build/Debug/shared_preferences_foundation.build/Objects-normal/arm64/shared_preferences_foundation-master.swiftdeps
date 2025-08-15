@@ -1,0 +1,9 @@
+version: "Apple Swift version 6.1 (swiftlang-6.1.0.110.21 clang-1700.0.13.3)"
+options: "fadd3c2f77edd039e2c6e20ed6fef6847059cc58b4903cffc01516c8ae2793cf"
+build_start_time: [1747730161, 419199000]
+build_end_time: [1747730165, 942351000]
+inputs:
+  ? "/Users/barindersingh/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.4/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/SharedPreferencesPlugin.swift"
+  : [1743576952, 959449505]
+  ? "/Users/barindersingh/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.4/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/messages.g.swift"
+  : [1743576952, 967184386]

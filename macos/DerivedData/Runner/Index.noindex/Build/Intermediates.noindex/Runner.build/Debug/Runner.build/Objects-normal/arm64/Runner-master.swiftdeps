@@ -1,0 +1,10 @@
+version: "Apple Swift version 6.1 (swiftlang-6.1.0.110.21 clang-1700.0.13.3)"
+options: "5c571749df5a37050d9bc1c47cf013706d62e4112b05b65c8c7a27be3bdc773a"
+build_start_time: [1747730161, 721534000]
+build_end_time: [1747730165, 941745000]
+inputs:
+  ? "/Users/barindersingh/AndroidStudioProjects/queezy/macos/DerivedData/Runner/Index.noindex/Build/Intermediates.noindex/Runner.build/Debug/Runner.build/DerivedSources/GeneratedAssetSymbols.swift"
+  : [1747730161, 716406029]
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/Flutter/GeneratedPluginRegistrant.swift": [1747729429, 42519555]
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/Runner/AppDelegate.swift": [1744704006, 239284269]
+  "/Users/barindersingh/AndroidStudioProjects/queezy/macos/Runner/MainFlutterWindow.swift": [1744704006, 242057061]

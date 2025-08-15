@@ -1,0 +1,9 @@
+version: "Apple Swift version 6.1 (swiftlang-6.1.0.110.21 clang-1700.0.13.3)"
+options: "e584590ca1501c855f3512652d46e5f21c07e1c1974cb02388caa75951888e70"
+build_start_time: [1747730161, 418992000]
+build_end_time: [1747730165, 942712000]
+inputs:
+  ? "/Users/barindersingh/.pub-cache/hosted/pub.dev/path_provider_foundation-2.4.1/darwin/path_provider_foundation/Sources/path_provider_foundation/PathProviderPlugin.swift"
+  : [1743576952, 694937341]
+  ? "/Users/barindersingh/.pub-cache/hosted/pub.dev/path_provider_foundation-2.4.1/darwin/path_provider_foundation/Sources/path_provider_foundation/messages.g.swift"
+  : [1743576952, 702102721]
